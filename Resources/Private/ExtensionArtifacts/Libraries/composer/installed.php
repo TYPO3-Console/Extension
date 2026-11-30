@@ -3,7 +3,7 @@
         'name' => 'typo3-console/libs',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'ffb7549012189b6244d75033cc7b729acba6be94',
+        'reference' => '0d73c7ca6420ec7667f7488c3f32209f573026de',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -31,7 +31,7 @@
         'typo3-console/libs' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'ffb7549012189b6244d75033cc7b729acba6be94',
+            'reference' => '0d73c7ca6420ec7667f7488c3f32209f573026de',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
